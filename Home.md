@@ -1,1 +1,2 @@
-Welcome to the lawyer_bot wiki!
+## Определение штампов
+[detect_stamp.py](http://ya.ru)
