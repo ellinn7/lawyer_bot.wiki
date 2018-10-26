@@ -1,2 +1,2 @@
 ## Определение штампов
-[detect_stamp.py](http://ya.ru)
+[detect_stamp.py](Определение-штампов)
